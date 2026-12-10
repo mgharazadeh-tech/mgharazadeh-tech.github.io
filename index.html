@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehrdad Gharazadeh | Mechanical Engineer, Static Equipment</title>
+<meta name="author" content="Mehrdad Gharazadeh">
+<meta name="description" content="Mechanical engineer for static equipment: API 650 storage tanks, ASME VIII pressure vessels and TEMA heat exchangers. Drawings and calculations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mgharazadeh-tech.github.io/">
+<meta property="og:title" content="Mehrdad Gharazadeh | Mechanical Engineer, Static Equipment">
+<meta property="og:description" content="Mechanical engineer for static equipment: API 650 storage tanks, ASME VIII pressure vessels and TEMA heat exchangers. Drawings and calculations.">
+<meta property="og:image" content="https://mgharazadeh-tech.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
+<style>
+:root{--ink:#1b2430;--grey:#55606d;--navy:#1f3a5f;--line:#d9dee5;--soft:#f4f6f9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:light}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Carlito,Calibri,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid #c8862b;outline-offset:2px}
+header.wrap{padding-top:40px;padding-bottom:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:start}
+h1{margin:0;font-size:clamp(32px,5vw,46px);color:var(--navy);line-height:1.1}
+.role{margin:4px 0 14px;font-size:clamp(20px,2.6vw,25px);color:var(--grey)}
+header p{margin:0 0 14px;max-width:62ch}
+.status{font-weight:700}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none}
+.portrait{width:160px;aspect-ratio:7/9;object-fit:cover;border-radius:6px;display:block}
+.key{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 8px}
+.key div{background:var(--soft);border-radius:6px;padding:14px 16px}
+.key b{display:block;font-size:26px;color:var(--navy);line-height:1.15}
+.key span{font-size:15px;color:var(--grey)}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;white-space:nowrap;padding-top:11px;padding-bottom:11px}
+nav a{text-decoration:none;font-weight:700;font-size:16px}
+section{padding:38px 0 6px;scroll-margin-top:48px}
+h2{margin:0 0 8px;font-size:clamp(23px,3vw,29px);color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:5px}
+h3{margin:0 0 8px;font-size:16px}
+.lead{margin:0 0 14px;max-width:80ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 18px}
+.facts div{max-width:100%}
+.facts dt{font-size:13px;color:var(--grey);text-transform:uppercase;letter-spacing:.05em}
+.facts dd{margin:0;font-weight:700;font-size:16px;max-width:78ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+figure{margin:0;min-width:0}
+.gal button{all:unset;display:block;width:100%;cursor:zoom-in;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-sizing:border-box;background:#fff}
+.gal button:hover{border-color:var(--navy)}
+.gal button:focus-visible{outline:3px solid #c8862b}
+.gal img{display:block;width:100%;height:230px;object-fit:contain;padding:6px}
+figcaption{font-size:14.5px;color:var(--grey);margin-top:6px;line-height:1.35}
+ul{padding-left:20px;max-width:86ch}
+li{margin-bottom:5px}
+.chart{max-width:620px;margin-top:20px}
+.bar{display:grid;grid-template-columns:130px minmax(0,1fr) 44px;gap:10px;align-items:center;margin-bottom:7px;font-size:15px}
+.track i{display:block;height:15px;background:#9aa6b5;border-radius:2px}
+.bar.best i{background:var(--navy)}
+.bar b{text-align:right}
+footer.wrap{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;padding-bottom:40px;font-size:15px;color:var(--grey)}
+dialog{border:0;border-radius:6px;padding:0;width:min(97vw,1700px);max-height:96vh;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(10,14,18,.82)}
+.dlg-bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);font-size:15px}
+.dlg-bar button{font:inherit;background:#fff;border:1px solid var(--line);border-radius:4px;padding:3px 12px;cursor:pointer}
+.dlg-body{overflow:auto;max-height:calc(96vh - 48px)}
+.dlg-body img{display:block;width:100%;height:auto;cursor:zoom-in}
+.dlg-body.zoom img{width:220%;max-width:none;cursor:zoom-out}
+@media (max-width:760px){
+ header.wrap{grid-template-columns:1fr;padding-top:24px}
+ .portrait{width:112px;order:-1}
+ .key{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:1fr}
+}
+@media print{nav,dialog{display:none}.gal{grid-template-columns:1fr 1fr}.gal img{height:60mm}figure,.key{break-inside:avoid}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div>
+<h1>Mehrdad Gharazadeh</h1>
+<p class="role">Mechanical Engineer, Static Equipment</p>
+<p>I design storage tanks, pressure vessels and heat exchangers, from the mechanical calculation to the fabrication drawings. I have nearly 10 years of experience in refinery, gas condensate and petrochemical projects. I am finishing an M.Sc. in Advanced Manufacturing at TU Chemnitz (March 2027).</p>
+<p class="status">Available part-time now and full-time from April 2027</p>
+<ul class="contact">
+<li><a href="mailto:mgharazadeh@gmail.com">mgharazadeh@gmail.com</a></li>
+<li><a href="https://www.linkedin.com/in/mehrdad-gharazadeh-1074b1115" target="_blank" rel="noopener">LinkedIn</a></li>
+<li>Chemnitz, Germany</li>
+<li>English C1, German B1</li>
+<li>EU Blue Card possible after graduation</li>
+</ul>
+</div>
+<img class="portrait" src="img/full/portrait.jpg" alt="Mehrdad Gharazadeh">
+</header>
+<div class="wrap">
+<div class="key">
+<div><b>~10 years</b><span>static equipment design</span></div>
+<div><b>94 m</b><span>largest tank diameter</span></div>
+<div><b>API 650 · ASME VIII</b><span>and TEMA</span></div>
+<div><b>AutoCAD · PV Elite</b><span>SolidWorks, AMETank</span></div>
+</div>
+</div>
+<nav aria-label="Sections"><div class="wrap">
+<a href="#tanks">Storage tanks</a><a href="#vessels">Pressure vessels</a><a href="#exchangers">Heat exchangers</a><a href="#equipment">Equipment</a><a href="#cabinet">SolidWorks</a><a href="#research">Research</a><a href="#thesis">Thesis</a>
+</div></nav>
+<main class="wrap">
+<p style="color:var(--grey);font-size:15px;margin:16px 0 -22px">Click a drawing to open it full size.</p>
+<section id="tanks">
+<h2>Storage tanks, API 650</h2>
+<p class="lead">I design API 650 storage tanks from 6 m to 94 m in diameter, from the process data sheet to the documents for fabrication and erection. They store crude oil, condensate, naphtha, kerosene, glycol, methanol and water.</p>
+<dl class="facts"><div><dt>Largest tank</dt><dd>94 m × 16.5 m, about 114,000 m³</dd></div><div><dt>Codes</dt><dd>API 650, API 2000</dd></div><div><dt>Software</dt><dd>AutoCAD, AMETank, Hexagon TANK, Excel</dd></div><div><dt>Projects</dt><dd>Southern Adish, Mokran and Bandar Abbas refineries, Assaluyeh tank farm, NIOEC pipeline (Kerman terminal), Naein pump station, Es-Sider tank farm</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/t-mokran-ga.jpg" data-cap="Crude oil tank, 94 m x 16.5 m, double-deck floating roof, Mokran refinery"><img src="img/thumb/t-mokran-ga.jpg" width="900" height="235" alt="Crude oil tank, 94 m x 16.5 m, double-deck floating roof, Mokran refinery" loading="lazy"></button><figcaption>Crude oil tank, 94 m x 16.5 m, double-deck floating roof, Mokran refinery</figcaption></figure><figure><button type="button" data-full="img/full/t-ba-ga2015.jpg" data-cap="External double-deck floating roof tank, Bandar Abbas refinery"><img src="img/thumb/t-ba-ga2015.jpg" width="900" height="700" alt="External double-deck floating roof tank, Bandar Abbas refinery" loading="lazy"></button><figcaption>External double-deck floating roof tank, Bandar Abbas refinery</figcaption></figure><figure><button type="button" data-full="img/full/t-ba-ga2013.jpg" data-cap="Dome roof tank with internal floating roof, Bandar Abbas refinery"><img src="img/thumb/t-ba-ga2013.jpg" width="900" height="368" alt="Dome roof tank with internal floating roof, Bandar Abbas refinery" loading="lazy"></button><figcaption>Dome roof tank with internal floating roof, Bandar Abbas refinery</figcaption></figure><figure><button type="button" data-full="img/full/t-kerman-ga.jpg" data-cap="Fixed cone roof tank, Kerman project"><img src="img/thumb/t-kerman-ga.jpg" width="900" height="826" alt="Fixed cone roof tank, Kerman project" loading="lazy"></button><figcaption>Fixed cone roof tank, Kerman project</figcaption></figure><figure><button type="button" data-full="img/full/t-essider-deck.jpg" data-cap="Floating roof deck structure"><img src="img/thumb/t-essider-deck.jpg" width="900" height="859" alt="Floating roof deck structure" loading="lazy"></button><figcaption>Floating roof deck structure</figcaption></figure><figure><button type="button" data-full="img/full/t-naein-ladder.jpg" data-cap="Rolling ladder, floating roof tank, Naein pump station"><img src="img/thumb/t-naein-ladder.jpg" width="900" height="619" alt="Rolling ladder, floating roof tank, Naein pump station" loading="lazy"></button><figcaption>Rolling ladder, floating roof tank, Naein pump station</figcaption></figure><figure><button type="button" data-full="img/full/t-naphtha-hatch.jpg" data-cap="Dip hatch and level switch, naphtha tank"><img src="img/thumb/t-naphtha-hatch.jpg" width="900" height="607" alt="Dip hatch and level switch, naphtha tank" loading="lazy"></button><figcaption>Dip hatch and level switch, naphtha tank</figcaption></figure></div>
+<ul><li><b>Roof types:</b> fixed cone (self-supported or on rafters and columns), dome (self-supported or on external girders), external floating (double-deck and pontoon) and internal floating.</li><li><b>Calculations:</b> shell, bottom, roof and roof structure, floating roof, wind, seismic (Annex E), pressure and vacuum (Annex F and V), anchors, venting and nozzle local stress.</li><li><b>Drawings:</b> general arrangement, plates with cutting plans, nozzles and manholes, stairs, platforms, wind girders, cooling water and foam system.</li><li><b>Documents:</b> data sheets, material take-off, material requisition, painting, erection and hydrotest procedures.</li><li><b>Review:</b> ITP, WPS/PQR, weld and NDT maps, NDT and PWHT procedures.</li></ul>
+</section>
+<section id="vessels">
+<h2>Pressure vessels, ASME VIII Div. 1</h2>
+<p class="lead">Vertical and horizontal pressure vessels, from the mechanical calculation to the fabrication drawings.</p>
+<dl class="facts"><div><dt>Diameter</dt><dd>0.5 to 3.0 m</dd></div><div><dt>Design pressure</dt><dd>1 to 16 barg</dd></div><div><dt>Types</dt><dd>Vertical on skirt or legs, horizontal on saddles</dd></div><div><dt>Software</dt><dd>PV Elite, AutoCAD</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/v-air.jpg" data-cap="Air receiver S9-V-101, Marun 3 oil field (2.5 m, 35 m³, 10 barg)"><img src="img/thumb/v-air.jpg" width="900" height="601" alt="Air receiver S9-V-101, Marun 3 oil field (2.5 m, 35 m³, 10 barg)" loading="lazy"></button><figcaption>Air receiver S9-V-101, Marun 3 oil field (2.5 m, 35 m³, 10 barg)</figcaption></figure><figure><button type="button" data-full="img/full/v-slopdrum.jpg" data-cap="Slop drums with ladder and platform, Pars Petrochemical Port"><img src="img/thumb/v-slopdrum.jpg" width="900" height="363" alt="Slop drums with ladder and platform, Pars Petrochemical Port" loading="lazy"></button><figcaption>Slop drums with ladder and platform, Pars Petrochemical Port</figcaption></figure><figure><button type="button" data-full="img/full/v-mixer.jpg" data-cap="Mixer vessel with heating coil, trailer-mounted mini refinery"><img src="img/thumb/v-mixer.jpg" width="900" height="456" alt="Mixer vessel with heating coil, trailer-mounted mini refinery" loading="lazy"></button><figcaption>Mixer vessel with heating coil, trailer-mounted mini refinery</figcaption></figure></div>
+<ul><li>Ten horizontal and vertical vessels for the Pars Petrochemical Port berths.</li><li>Services: compressed air, process gases, crude oil and water.</li><li>For the mini refinery I also designed the skid frame that carries the vessels.</li></ul>
+</section>
+<section id="exchangers">
+<h2>Heat exchangers, TEMA</h2>
+<p class="lead">Mechanical calculations and complete fabrication drawing sets for seven shell-and-tube heat exchangers (Kimia Project).</p>
+<dl class="facts"><div><dt>Types</dt><dd>AES floating head, AEU U-tube</dd></div><div><dt>Design up to</dt><dd>36 barg, 250 °C, 4 tube passes</dd></div><div><dt>Codes</dt><dd>TEMA, ASME VIII Div. 1</dd></div><div><dt>Software</dt><dd>PV Elite, AutoCAD</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/x-e427.jpg" data-cap="U-tube exchanger, general arrangement"><img src="img/thumb/x-e427.jpg" width="900" height="357" alt="U-tube exchanger, general arrangement" loading="lazy"></button><figcaption>U-tube exchanger, general arrangement</figcaption></figure><figure><button type="button" data-full="img/full/x-e416.jpg" data-cap="Floating head exchanger, general arrangement"><img src="img/thumb/x-e416.jpg" width="900" height="473" alt="Floating head exchanger, general arrangement" loading="lazy"></button><figcaption>Floating head exchanger, general arrangement</figcaption></figure></div>
+<ul><li>Drawings include tube sheets, baffles, pass partitions, tube hole layout, saddles, gaskets, name plate and weld details.</li><li>Materials: 316L and 304L stainless steel, carbon steel saddles. Services: cooling water, sour water, waste water and bottom liquid.</li></ul>
+</section>
+<section id="equipment">
+<h2>Water tanks and process equipment</h2>
+<p class="lead">Equipment I designed and drew from the first concept to fabrication, and an Excel tool for sizing cyclones.</p>
+<dl class="facts"><div><dt>Elevated tank</dt><dd>30 m³ on a 20 m steel tower</dd></div><div><dt>Code</dt><dd>AWWA D-100</dd></div><div><dt>Software</dt><dd>AutoCAD, SolidWorks, Excel</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/e-tk170.jpg" data-cap="Elevated potable water tank TK-170, Petrosadian"><img src="img/thumb/e-tk170.jpg" width="900" height="848" alt="Elevated potable water tank TK-170, Petrosadian" loading="lazy"></button><figcaption>Elevated potable water tank TK-170, Petrosadian</figcaption></figure><figure><button type="button" data-full="img/full/e-decanter.jpg" data-cap="Decanter: drawing and installed unit"><img src="img/thumb/e-decanter.jpg" width="900" height="671" alt="Decanter: drawing and installed unit" loading="lazy"></button><figcaption>Decanter: drawing and installed unit</figcaption></figure><figure><button type="button" data-full="img/full/e-cyclone.jpg" data-cap="Excel tool for dust cyclone sizing"><img src="img/thumb/e-cyclone.jpg" width="900" height="577" alt="Excel tool for dust cyclone sizing" loading="lazy"></button><figcaption>Excel tool for dust cyclone sizing</figcaption></figure></div>
+<ul><li><b>TK-170:</b> full drawing set for tower and tank, nozzles, ladder, platforms, structural details and part lists.</li><li><b>Decanter:</b> circular decanter inside a concrete basin, with support frame, lifting lugs, part list and plate cutting plan.</li><li><b>Cyclone tool:</b> calculates dimensions, velocities, cut size, pressure drop and efficiency from gas and dust data.</li></ul>
+</section>
+<section id="cabinet">
+<h2>Analyzer cabinet and sheet metal, SolidWorks</h2>
+<p class="lead">An outdoor cabinet for an oxygen analyzer with its sample conditioning system, and sheet metal parts.</p>
+<dl class="facts"><div><dt>Software</dt><dd>SolidWorks, incl. Sheet Metal</dd></div><div><dt>Sheet thickness</dt><dd>1.5 to 4 mm</dd></div><div><dt>Output</dt><dd>3D assembly, drawings, bill of materials</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/e-cabinet.jpg" data-cap="Analyzer cabinet, 3D renders"><img src="img/thumb/e-cabinet.jpg" width="900" height="270" alt="Analyzer cabinet, 3D renders" loading="lazy"></button><figcaption>Analyzer cabinet, 3D renders</figcaption></figure><figure><button type="button" data-full="img/full/e-cabinet-a.jpg" data-cap="Cabinet assembly drawing with parts list"><img src="img/thumb/e-cabinet-a.jpg" width="900" height="998" alt="Cabinet assembly drawing with parts list" loading="lazy"></button><figcaption>Cabinet assembly drawing with parts list</figcaption></figure><figure><button type="button" data-full="img/full/e-cabinet-b.jpg" data-cap="Cabinet general arrangement and sections"><img src="img/thumb/e-cabinet-b.jpg" width="900" height="798" alt="Cabinet general arrangement and sections" loading="lazy"></button><figcaption>Cabinet general arrangement and sections</figcaption></figure><figure><button type="button" data-full="img/full/e-sheetmetal.jpg" data-cap="Sheet metal parts with flat patterns"><img src="img/thumb/e-sheetmetal.jpg" width="900" height="610" alt="Sheet metal parts with flat patterns" loading="lazy"></button><figcaption>Sheet metal parts with flat patterns</figcaption></figure></div>
+<ul><li>The model covers frame, door with window, cable ducts, C-rails, vortex cooler, filter regulators, calibration gas cylinders and tubing.</li><li>Flat patterns are ready for laser cutting and CNC bending.</li></ul>
+</section>
+<section id="research">
+<h2>Research at TU Chemnitz</h2>
+<p class="lead">Contact between a braided synthetic rope and a pulley. A wavy pulley surface that follows the braid at 45° had 78 % lower peak contact pressure than a flat pulley in the simulation.</p>
+<dl class="facts"><div><dt>Software</dt><dd>Abaqus/Explicit, Python, Rhino/Grasshopper, SolidWorks</dd></div><div><dt>Rope</dt><dd>6.5 mm, 12 strands</dd></div><div><dt>Position</dt><dd>Student research assistant, Micro Manufacturing Technology</dd></div></dl>
+<div class="gal"><figure><button type="button" data-full="img/full/r-rope.jpg" data-cap="Rope on the wavy pulley, and the four pulley surfaces"><img src="img/thumb/r-rope.jpg" width="1800" height="345" alt="Rope on the wavy pulley, and the four pulley surfaces" loading="lazy"></button><figcaption>Rope on the wavy pulley, and the four pulley surfaces</figcaption></figure></div>
+<div class="chart"><h3>Peak contact pressure (MPa), simulation</h3><div class="bar"><span>Flat (reference)</span><span class="track"><i style="width:94%"></i></span><b>4.52</b></div><div class="bar"><span>Grooved</span><span class="track"><i style="width:52%"></i></span><b>2.52</b></div><div class="bar"><span>Wavy 30°</span><span class="track"><i style="width:100%"></i></span><b>4.81</b></div><div class="bar best"><span>Wavy 45°</span><span class="track"><i style="width:20%"></i></span><b>0.98</b></div></div>
+</section>
+<section id="thesis">
+<h2>Master's thesis</h2>
+<p class="lead">Thermo-mechanical modelling of burr formation in deformational cutting of polyamide 6: how the tool temperature changes the burr and the recovery of the material.</p>
+<ul>
+<li>Abaqus/Explicit models with Lagrangian and Coupled Eulerian-Lagrangian (CEL) methods.</li>
+<li>VUMAT user subroutine (Fortran) for damage and viscoplastic recovery of the polymer.</li>
+<li>Python scripts for residual stress and temperature results.</li>
+</ul>
+</section>
+
+</main>
+<footer class="wrap">Drawings are shown with permission. Title blocks, revision tables, signatures and company logos were removed. More drawings and reference letters from my employers are available on request. Updated December 2026.</footer>
+<dialog id="dlg" aria-label="Drawing viewer">
+<div class="dlg-bar"><span id="dlg-cap"></span><span><button type="button" id="dlg-zoom">Zoom</button> <button type="button" id="dlg-close">Close</button></span></div>
+<div class="dlg-body" id="dlg-body"><img id="dlg-img" alt=""></div>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('dlg'),img=document.getElementById('dlg-img'),cap=document.getElementById('dlg-cap'),body=document.getElementById('dlg-body');
+  function zoom(){body.classList.toggle('zoom')}
+  document.querySelectorAll('.gal button').forEach(function(b){
+    b.addEventListener('click',function(){
+      body.classList.remove('zoom');
+      img.src=b.dataset.full; img.alt=b.dataset.cap; cap.textContent=b.dataset.cap;
+      if(dlg.showModal) dlg.showModal();
+    });
+  });
+  img.addEventListener('click',zoom);
+  document.getElementById('dlg-zoom').addEventListener('click',zoom);
+  document.getElementById('dlg-close').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+</body>
+</html>
